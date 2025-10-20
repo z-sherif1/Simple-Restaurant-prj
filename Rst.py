@@ -79,10 +79,16 @@ class Restaurant:
 def main():
     restaurant = Restaurant("AboAli Dinner")
     
-    restaurant.menu.add_item(Menu_item("Pizza" , 80))
-    restaurant.menu.add_item(Menu_item("Burger", 60))
-    restaurant.menu.add_item(Menu_item("Pasta", 70))
-    restaurant.menu.add_item(Menu_item("Pepsi", 20))
+    restaurant.menu.add_item(Menu_item("Pizza          ", 80))
+    restaurant.menu.add_item(Menu_item("Burger         ", 60))
+    restaurant.menu.add_item(Menu_item("Pasta          ", 70))
+    restaurant.menu.add_item(Menu_item("Pepsi          ", 20))
+    restaurant.menu.add_item(Menu_item("V Cola         ", 20))
+    restaurant.menu.add_item(Menu_item("Fried Checken  ", 120))
+    restaurant.menu.add_item(Menu_item("Margerita      ", 180))
+    restaurant.menu.add_item(Menu_item("Fish sengary   ", 130))
+    restaurant.menu.add_item(Menu_item("7up            ", 20))
+    restaurant.menu.add_item(Menu_item("Frize          ", 55))
 
     restaurant.take_order()
 
